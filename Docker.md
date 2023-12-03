@@ -43,6 +43,7 @@ https://docs.docker.com/engine/install/debian/
 
 # 🐳 Docker
 * Dozzle : https://github.com/TristanSuper/geek/wiki/Docker-Dozzle
+* Portainer : https://github.com/TristanSuper/geek/wiki/Docker-Portainer
 
 ***
 
