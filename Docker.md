@@ -5,23 +5,23 @@ https://docs.docker.com/engine/install/debian/
 
 # 💼 Commandes
 ## 📚 Arrêt/démarrage de container
-> sudo docker stop `container`
-> sudo docker start `container`
+* sudo docker stop `container`
+* sudo docker start `container`
 
 ## 📚 Suppression de container
-> sudo docker rm `container`
+* sudo docker rm `container`
 
 ## 📚 Création de volume
-> sudo docker volume create `volume`
+* sudo docker volume create `volume`
 
 ## 📚 Suppression des images inutilisées
-> docker image prune -a -f
+* docker image prune -a -f
 
 ## 📚 Suppression des volumes inutilisés
-> docker volume prune -f
+* docker volume prune -f
 
 ## 📚 Exécuter une commande dans un container
-> sudo docker run -it `container` `commande`
+* sudo docker run -it `container` `commande`
 
 ***
 
