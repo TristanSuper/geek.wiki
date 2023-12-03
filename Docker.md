@@ -27,7 +27,7 @@ https://docs.docker.com/engine/install/debian/
 
 # 🐳 Ressources
 ## 🐳 Administration
-* https://github.com/TristanSuper/geek/wiki/Docker-Dash.dot
+* Dash.dot : https://github.com/TristanSuper/geek/wiki/Docker-Dash.dot
 
 > [nginx](/docker/nginx)
 > [sshwifty](/docker/sshwifty)
