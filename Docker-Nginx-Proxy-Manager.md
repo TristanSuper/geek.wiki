@@ -11,7 +11,6 @@
 
 # 🐳 Note
 > La connexion en HTTP (non SSL) pour le premier login ne fonctionne pas sur Google Chrome. Microsoft Edge recommandé.
-{.is-warning}
 
 # 🐳 Références
 * https://nginxproxymanager.com/setup/#initial-run
