@@ -49,6 +49,7 @@ https://docs.docker.com/engine/install/debian/
 # 🐳 Fédiverse
 * Lemmy : https://github.com/TristanSuper/geek/wiki/Docker-Lemmy
 * Mastodon : https://github.com/TristanSuper/geek/wiki/Docker-Mastodon
+* Peertube : https://github.com/TristanSuper/geek/wiki/Docker-Peertube
 
 ***
 
