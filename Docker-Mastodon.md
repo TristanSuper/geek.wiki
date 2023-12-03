@@ -1,8 +1,8 @@
 > Installation à déconseiller sur un Synology. Le volume de reqêtes est tel que les disques mécaniques ne suivent pas la charge.
 
 # 🐳 Prérequis
-* Créer une base `mastodon` sur le serveur Postgres.
-* Avoir lancé Redis
+* Créer une base `mastodon` sur le serveur [Postgres](https://github.com/TristanSuper/geek/wiki/Docker-Postgres).
+* Avoir lancé [Redis](https://github.com/TristanSuper/geek/wiki/Docker-Redis)
 
 # 🐳 Image
 * linuxserver/mastodon:latest
