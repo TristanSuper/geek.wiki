@@ -14,25 +14,26 @@
 * RUST_LOG="warn"
 
 # 🐳 config.hjson
+
 {
-database: {
-database: "lemmy"
-host: "Adresse IP du serveur de bases de données"
-user: "root"
-password: "`Mot de passe Postgres`"
-}
-hostname: "`lemmy.domain.com`"
-bind: "0.0.0.0"
-port: 8536
-tls_enabled: true
-email: {
-smtp_server: "`Serveur SMTP`:465"
-smtp_login: "`user@domain.com`"
-smtp_password: "`Mot de passe mail`"
-smtp_from_address: "`noreply@domain.com`"
-tls_type: "starttls"
-}
-}
+<br> &nbsp; database: {
+<br> &nbsp; database: "lemmy"
+<br> &nbsp; host: "Adresse IP du serveur de bases de données"
+<br> &nbsp; user: "root"
+<br> &nbsp; password: "`Mot de passe Postgres`"
+<br>}
+<br>hostname: "`lemmy.domain.com`"
+<br>bind: "0.0.0.0"
+<br>port: 8536
+<br>tls_enabled: true
+<br>email: {
+<br> &nbsp; smtp_server: "`Serveur SMTP`:465"
+<br> &nbsp; smtp_login: "`user@domain.com`"
+<br> &nbsp; smtp_password: "`Mot de passe mail`"
+<br> &nbsp; smtp_from_address: "`noreply@domain.com`"
+<br> &nbsp; tls_type: "starttls"
+<br>}
+<br>}
 
 
 
