@@ -46,6 +46,9 @@ https://docs.docker.com/engine/install/debian/
 * Portainer : https://github.com/TristanSuper/geek/wiki/Docker-Portainer
 * Watchtower : https://github.com/TristanSuper/geek/wiki/Docker-Watchtower
 
+# 🐳 Fédiverse
+* Lemmy : https://github.com/TristanSuper/geek/wiki/Docker-Lemmy
+
 ***
 
 # 🐳 Ressources
