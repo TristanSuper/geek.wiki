@@ -8,7 +8,7 @@
 
 # 🐳 Nettoyage automatique des images inutilisées
 * Commande Docker : https://github.com/TristanSuper/geek/wiki/Docker#-suppression-des-images-inutilisées
-* Paramétrage du CRON : 
+* Paramétrage du CRON : https://github.com/TristanSuper/geek/wiki/Linux-CRON
 
 # 🐳 Installation sur un Synology
 
