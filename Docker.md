@@ -28,6 +28,7 @@ https://docs.docker.com/engine/install/debian/
 # 🐳 Containers
 ## 🐳 Administration
 * Dash.dot : https://github.com/TristanSuper/geek/wiki/Docker-Dash.dot
+* Nginx Proxy Manager : https://github.com/TristanSuper/geek/wiki/Docker-Nginx-Proxy-Manager
 
 ***
 
