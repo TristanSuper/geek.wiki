@@ -41,6 +41,9 @@ https://docs.docker.com/engine/install/debian/
 * Gitlab : https://github.com/TristanSuper/geek/wiki/Docker-Gitlab
 * WikiJS : https://github.com/TristanSuper/geek/wiki/Docker-WikiJS
 
+# 🐳 Docker
+* Dozzle : https://github.com/TristanSuper/geek/wiki/Docker-Dozzle
+
 ***
 
 # 🐳 Ressources
