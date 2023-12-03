@@ -50,6 +50,8 @@ https://docs.docker.com/engine/install/debian/
 * Lemmy : https://github.com/TristanSuper/geek/wiki/Docker-Lemmy
 * Mastodon : https://github.com/TristanSuper/geek/wiki/Docker-Mastodon
 * Peertube : https://github.com/TristanSuper/geek/wiki/Docker-Peertube
+* Pixelfed : https://github.com/TristanSuper/geek/wiki/Docker-Pixelfed
+* Writefreely : https://github.com/TristanSuper/geek/wiki/Docker-Writefreely
 
 ***
 
