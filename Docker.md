@@ -33,6 +33,7 @@ https://docs.docker.com/engine/install/debian/
 # 🐳 Bases de données
 * Adminer : https://github.com/TristanSuper/geek/wiki/Docker-Adminer
 * MySQL : https://github.com/TristanSuper/geek/wiki/Docker-MySQL
+* Postgres : https://github.com/TristanSuper/geek/wiki/Docker-Postgres
 
 ***
 
