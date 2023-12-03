@@ -1,23 +1,17 @@
-> [< Lemmy](/docker/lemmy)
-{.is-info}
+# 🐳 Domaine
+* `lemmyback.domain.com`
 
----
+# 🐳 Image
+* dessalines/lemmy
 
-# Lemmy-back
-## Domaine
-> lemmyback.tristansuper.com
+# 🐳 Ports
+* 8536:8536
 
-## Image
-> dessalines/lemmy
+# 🐳 Volumes
+* /var/lib/docker/volumes/lemmy/_data/config.hjson:/config/config.hjson
 
-## Ports
-> 8536:8536
-
-## Volumes
-> /var/lib/docker/volumes/lemmy/_data/config.hjson:/config/config.hjson
-
-## .env
-> RUST_LOG="warn"
+# 🐳 .env
+* RUST_LOG="warn"
 
 # 🐳 config.hjson
 {
