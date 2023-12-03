@@ -1,33 +1,34 @@
-# 💼 Installation
+# 🐳 Installation
 https://docs.docker.com/engine/install/debian/
 
 ***
 
-# 💼 Commandes
-## 📚 Arrêt/démarrage de container
+# 🐳 Commandes
+## 🐳 Arrêt/démarrage de container
 * sudo docker stop `container`
 * sudo docker start `container`
 
-## 📚 Suppression de container
+## 🐳 Suppression de container
 * sudo docker rm `container`
 
-## 📚 Création de volume
+## 🐳 Création de volume
 * sudo docker volume create `volume`
 
-## 📚 Suppression des images inutilisées
+## 🐳 Suppression des images inutilisées
 * docker image prune -a -f
 
-## 📚 Suppression des volumes inutilisés
+## 🐳 Suppression des volumes inutilisés
 * docker volume prune -f
 
-## 📚 Exécuter une commande dans un container
+## 🐳 Exécuter une commande dans un container
 * sudo docker run -it `container` `commande`
 
 ***
 
-# 💼 Ressources
-### 📚 Administration
-> [dashdot](/docker/dashdot)
+# 🐳 Ressources
+## 🐳 Administration
+* https://github.com/TristanSuper/geek/wiki/Docker-Dash.dot
+
 > [nginx](/docker/nginx)
 > [sshwifty](/docker/sshwifty)
 
