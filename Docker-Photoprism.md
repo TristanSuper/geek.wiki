@@ -1,17 +1,17 @@
-# Image
+# 🐳 Image
 * photoprism/photoprism:latest
 
-# Ports
+# 🐳 Ports
 * 2342:2342
 * 2442:2442
 * 2443:2443
 
-# Volumes
+# 🐳 Volumes
 * /docker/photoprism/storage:/photoprism/storage
 * /docker/photoprism/originals:/photoprism/originals
 * /docker/photoprism/import:/photoprism/import
 
-# .env
+# 🐳 .env
 * TMPDIR=/tmp
 * PROG=photoprism
 * PHOTOPRISM_ASSETS_PATH=/opt/photoprism/assets
