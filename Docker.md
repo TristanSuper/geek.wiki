@@ -54,7 +54,7 @@ https://docs.docker.com/engine/install/debian/
 * Writefreely : https://github.com/TristanSuper/geek/wiki/Docker-Writefreely
 
 # 🐳 Gaming
-* https://github.com/TristanSuper/geek/wiki/Docker-Minecraft 
+* Minecraft : https://github.com/TristanSuper/geek/wiki/Docker-Minecraft 
 
 ***
 
