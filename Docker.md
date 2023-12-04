@@ -53,6 +53,9 @@ https://docs.docker.com/engine/install/debian/
 * Pixelfed : https://github.com/TristanSuper/geek/wiki/Docker-Pixelfed
 * Writefreely : https://github.com/TristanSuper/geek/wiki/Docker-Writefreely
 
+# 🐳 Gaming
+* https://github.com/TristanSuper/geek/wiki/Docker-Minecraft 
+
 ***
 
 # 🐳 Ressources
