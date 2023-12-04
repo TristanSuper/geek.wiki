@@ -56,6 +56,14 @@ https://docs.docker.com/engine/install/debian/
 # 🐳 Gaming
 * Minecraft : https://github.com/TristanSuper/geek/wiki/Docker-Minecraft 
 
+# 🐳 Gestionnaire de fichiers
+* Filebrowser : https://github.com/TristanSuper/geek/wiki/Docker-Filebrowser
+
+# 🐳 Media
+* FreshRSS : https://github.com/TristanSuper/geek/wiki/Docker-FreshRSS
+* Jellyfin : https://github.com/TristanSuper/geek/wiki/Docker-Jellyfin
+* Kavita : https://github.com/TristanSuper/geek/wiki/Docker-Kavita
+
 ***
 
 # 🐳 Ressources
