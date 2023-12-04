@@ -63,6 +63,7 @@ https://docs.docker.com/engine/install/debian/
 * FreshRSS : https://github.com/TristanSuper/geek/wiki/Docker-FreshRSS
 * Jellyfin : https://github.com/TristanSuper/geek/wiki/Docker-Jellyfin
 * Kavita : https://github.com/TristanSuper/geek/wiki/Docker-Kavita
+* Photoprism : https://github.com/TristanSuper/geek/wiki/Docker-Photoprism
 
 ***
 
