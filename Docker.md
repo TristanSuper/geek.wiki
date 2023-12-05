@@ -67,6 +67,7 @@ https://docs.docker.com/engine/install/debian/
 
 # 🐳 Productivité
 * AgenDAV : https://github.com/TristanSuper/geek/wiki/Docker-AgenDAV
+* Baikal : https://github.com/TristanSuper/geek/wiki/Docker-Baikal
 
 ***
 
