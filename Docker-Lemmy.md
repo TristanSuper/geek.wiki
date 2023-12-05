@@ -1,3 +1,5 @@
+> Cette installation ne prend pas en charge les images miniatures des liens postés. En effet, elles finissent pas occuper énormément de place sans possibilité de purge.
+
 # 🐳 Postgres
 * Création de la base [Postgres](https://github.com/TristanSuper/geek/wiki/Docker-Postgres) `lemmy`
 
