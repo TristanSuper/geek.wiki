@@ -8,7 +8,7 @@
 * https://github.com/TristanSuper/geek/wiki/Docker-Lemmy-UI
 
 # 🐳 Nginx Proxy manager
-* https://github.com/TristanSuper/geek/wiki/Lemmy-Nginx-Proxy-Manager
+* https://github.com/TristanSuper/geek/wiki/Docker-Lemmy-Nginx-Proxy-Manager
 
 # 🐳 Ressources
 * https://mariushosting.com/how-to-install-lemmy-on-your-synology-nas/
