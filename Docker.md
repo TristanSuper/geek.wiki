@@ -71,6 +71,13 @@ https://docs.docker.com/engine/install/debian/
 * Dailynotes : https://github.com/TristanSuper/geek/wiki/Docker-Daily-Notes
 * Snappymail : https://github.com/TristanSuper/geek/wiki/Docker-Snappymail
 
+# 🐳 Non classé
+* Apache : https://github.com/TristanSuper/geek/wiki/Docker-Apache
+* Jupyter : https://github.com/TristanSuper/geek/wiki/Docker-Jupyter
+* Linkstack : https://github.com/TristanSuper/geek/wiki/Docker-Linkstack
+* Pingvin : https://github.com/TristanSuper/geek/wiki/Docker-Pingvin
+* Umami : https://github.com/TristanSuper/geek/wiki/Docker-Umami
+
 ***
 
 # 🐳 Ressources
