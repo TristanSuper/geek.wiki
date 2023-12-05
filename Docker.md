@@ -69,6 +69,7 @@ https://docs.docker.com/engine/install/debian/
 * AgenDAV : https://github.com/TristanSuper/geek/wiki/Docker-AgenDAV
 * Baikal : https://github.com/TristanSuper/geek/wiki/Docker-Baikal
 * Dailynotes : https://github.com/TristanSuper/geek/wiki/Docker-Daily-Notes
+* Snappymail : https://github.com/TristanSuper/geek/wiki/Docker-Snappymail
 
 ***
 
