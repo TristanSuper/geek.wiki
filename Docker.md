@@ -46,6 +46,10 @@ https://docs.docker.com/engine/install/debian/
 * Portainer : https://github.com/TristanSuper/geek/wiki/Docker-Portainer
 * Watchtower : https://github.com/TristanSuper/geek/wiki/Docker-Watchtower
 
+# 🐳 Développement
+* Jupyter : https://github.com/TristanSuper/geek/wiki/Docker-Jupyter
+* Code server : https://github.com/TristanSuper/geek/wiki/Docker-Codeserver
+
 # 🐳 Fédiverse
 * Lemmy : https://github.com/TristanSuper/geek/wiki/Docker-Lemmy
 * Mastodon : https://github.com/TristanSuper/geek/wiki/Docker-Mastodon
@@ -73,7 +77,6 @@ https://docs.docker.com/engine/install/debian/
 
 # 🐳 Non classé
 * Apache : https://github.com/TristanSuper/geek/wiki/Docker-Apache
-* Jupyter : https://github.com/TristanSuper/geek/wiki/Docker-Jupyter
 * Linkstack : https://github.com/TristanSuper/geek/wiki/Docker-Linkstack
 * Pingvin : https://github.com/TristanSuper/geek/wiki/Docker-Pingvin
 * Umami : https://github.com/TristanSuper/geek/wiki/Docker-Umami
