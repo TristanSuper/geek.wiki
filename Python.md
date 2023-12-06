@@ -1,3 +1,6 @@
+# 🐍 Environnement de développement
+* Visual Studio Code : https://github.com/TristanSuper/geek/wiki/Visual-Studio-Code
+
 # 🐍 Ressources
 * Les chaines de caractères : https://github.com/TristanSuper/geek/wiki/Python-Les-chaines-de-caracteres
 * Bibliothèque Datetime : https://github.com/TristanSuper/geek/wiki/Python-Bibliotheque-Datetime
