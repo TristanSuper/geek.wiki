@@ -1,5 +1,6 @@
 # ⛳ Tutos
 * 🚀 Freebox Delta : https://github.com/TristanSuper/geek/wiki/Freebox-Delta
+* 👻 VPS OVH : https://github.com/TristanSuper/geek/wiki/VPS-OVH
 * 🐳 Docker : https://github.com/TristanSuper/geek/wiki/Docker
 * 🐧 Linux : https://github.com/TristanSuper/geek/wiki/Linux
 * 🐍 Python : https://github.com/TristanSuper/geek/wiki/Python
