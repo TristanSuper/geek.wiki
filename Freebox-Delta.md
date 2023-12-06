@@ -1,6 +1,6 @@
 # 🚀 Freebox Delta
 ## 🚀 Hard
-* Upgrader à 8Go de RAM : https://www.amazon.fr/dp/B071KNKBQ1?ref_=cm_sw_r_apin_dp_K58ZVXNH6BWNSN7364MC
+* Upgrade à 8Go de RAM : https://www.amazon.fr/dp/B071KNKBQ1?ref_=cm_sw_r_apin_dp_K58ZVXNH6BWNSN7364MC
 ## 🚀 Soft
 1. Installation Debian
 1. Installation Docker : https://github.com/TristanSuper/geek/wiki/Docker#-installation
