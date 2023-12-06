@@ -2,7 +2,7 @@
 * 🚀 Freebox Delta : https://github.com/TristanSuper/geek/wiki/Freebox-Delta
 * 🐳 Docker : https://github.com/TristanSuper/geek/wiki/Docker
 * 🐧 Linux : https://github.com/TristanSuper/geek/wiki/Linux
-* 🐍 Python : https://wiki.tristansuper.com/developpement/python
+* 🐍 Python : https://github.com/TristanSuper/geek/wiki/Python
 ***
 # ⛳ Ressources
 * 😊 https://apps.timwhitlock.info/emoji/tables/unicode
