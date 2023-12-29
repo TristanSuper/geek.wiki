@@ -1,8 +1,8 @@
 # 🐳 Image
-* linuxserver/kavita
+* kizaing/kavita
 
 # 🐳 Volumes
-* /path/to/appdata/config:/config
+* /path/to/appdata/config:/kavita/config
 * /path/to/data:/data (Read only)
 
 # 🐳 Ports
