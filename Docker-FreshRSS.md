@@ -5,7 +5,7 @@
 * 86:80
 
 # 🐳 Volumes
-* freshrss:/var/www/FreshRSS/data
+* freshrss:/config
 
 # 🐳 .env
 * CRON_MIN=50
