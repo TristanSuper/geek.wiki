@@ -8,5 +8,6 @@
 # ⛳ Ressources
 * 😊 https://apps.timwhitlock.info/emoji/tables/unicode
 * 🎨 https://www.dafont.com/fr/
+* 🎨 https://fontawesome.com/search?s=solid&f=classic&o=r
 * 📑 https://regex101.com
 * 🎻 https://studio.youtube.com/channel/UCxs0-eKU0Eq5T8xmjHCQgwA/music
