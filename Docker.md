@@ -68,6 +68,7 @@ https://docs.docker.com/engine/install/debian/
 * Jellyfin : https://github.com/TristanSuper/geek/wiki/Docker-Jellyfin
 * Kavita : https://github.com/TristanSuper/geek/wiki/Docker-Kavita
 * Photoprism : https://github.com/TristanSuper/geek/wiki/Docker-Photoprism
+* YoutubeDownloader : https://github.com/TristanSuper/geek/wiki/Docker-Youtubedownloader
 
 # 🐳 Productivité
 * AgenDAV : https://github.com/TristanSuper/geek/wiki/Docker-AgenDAV
