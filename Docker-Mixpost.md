@@ -14,7 +14,7 @@
 
 # 🐳 .env
 * APP_URL=https://www.url.com
-* APP_KEY=base64:3UKQ+r6rjvAdFg53KpD/8UnLAV5Xq6uCpua/85iSGzw=
+* APP_KEY= Key à générer ici : https://mixpost.app/tools/encryption-key-generator
 * DB_DATABASE=mixpost
 * DB_USERNAME= User de base de données
 * DB_PASSWORD= Mot de passe de base de données
