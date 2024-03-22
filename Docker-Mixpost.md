@@ -13,7 +13,7 @@
 * /var/www/html/storage/logs
 
 # 🐳 .env
-* APP_URL=https://social.tristan.ovh
+* APP_URL=https://www.url.com
 * APP_KEY=base64:3UKQ+r6rjvAdFg53KpD/8UnLAV5Xq6uCpua/85iSGzw=
 * DB_DATABASE=mixpost
 * DB_USERNAME= User de base de données
