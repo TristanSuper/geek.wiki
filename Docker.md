@@ -78,10 +78,10 @@ https://docs.docker.com/engine/install/debian/
 
 # 🐳 Social
 * Mixpost : https://github.com/TristanSuper/geek/wiki/Docker-Mixpost
+* Linkstack : https://github.com/TristanSuper/geek/wiki/Docker-Linkstack
 
 # 🐳 Non classé
 * Apache : https://github.com/TristanSuper/geek/wiki/Docker-Apache
-* Linkstack : https://github.com/TristanSuper/geek/wiki/Docker-Linkstack
 * Pingvin : https://github.com/TristanSuper/geek/wiki/Docker-Pingvin
 * Umami : https://github.com/TristanSuper/geek/wiki/Docker-Umami
 
