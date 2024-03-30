@@ -84,6 +84,7 @@ https://docs.docker.com/engine/install/debian/
 # 🐳 Non classé
 * Apache : https://github.com/TristanSuper/geek/wiki/Docker-Apache
 * Pingvin : https://github.com/TristanSuper/geek/wiki/Docker-Pingvin
+* Slash : https://github.com/TristanSuper/geek/wiki/Docker-Slash
 * Umami : https://github.com/TristanSuper/geek/wiki/Docker-Umami
 
 ***
