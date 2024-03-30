@@ -49,6 +49,7 @@ https://docs.docker.com/engine/install/debian/
 # 🐳 Développement
 * Jupyter : https://github.com/TristanSuper/geek/wiki/Docker-Jupyter
 * Code server : https://github.com/TristanSuper/geek/wiki/Docker-Codeserver
+* Opengist : https://github.com/TristanSuper/geek/wiki/Docker-Opengist
 
 # 🐳 Fédiverse
 * Lemmy : https://github.com/TristanSuper/geek/wiki/Docker-Lemmy
