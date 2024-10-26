@@ -19,5 +19,9 @@
 # 🐳 Administration
 * https://`domain.com`/login
 
+# 🐳 Synology
+docker run -d --name linkstack --restart always -e HTTP_SERVER_NAME=social.XXX.synology.me -p 83:443 -p 84:80 -v linkstack:/htdocs linkstackorg/linkstack:latest
+
+
 # 🐳 Références
 * https://github.com/LinkStackOrg/linkstack-docker#5
