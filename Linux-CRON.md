@@ -9,7 +9,7 @@
 * 0 22 * * * /sbin/shutdown -r now
 
 # 🐧 Chargement des modifications
-* SSH : `sudo systemctl restart rsyslog && sudo systemctl restart cron`
+* SSH : `sudo service cron reload`
 
 # 🐧 Avertissement
 >  L'horaire du VPS est l'heure GMT. +2h donc.
