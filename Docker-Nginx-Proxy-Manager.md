@@ -2,7 +2,7 @@
 * `sudo docker create volume nginx && sudo docker create volume nginx_certs`
 
 # 🐳 Container
-* `sudo docker run -d --name nginx -p 80:80 -p 443:443 -p 81:81 -v nginx:/data -v nginx_certs:/etc/letsencrypt jc21/nginx-proxy-manager:latest`
+* `sudo docker run -d --name nginx -p 80:80 -p 443:443 -p 81:81 -v nginx-data:/data -v nginx-certs:/etc/letsencrypt jc21/nginx-proxy-manager:latest`
 
 # 🐳 Premier login
 * http://`Adresse IP du serveur`:81
