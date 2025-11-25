@@ -86,6 +86,7 @@ https://docs.docker.com/engine/install/debian/
 * Pingvin : https://github.com/TristanSuper/geek/wiki/Docker-Pingvin
 * Slash : https://github.com/TristanSuper/geek/wiki/Docker-Slash
 * Umami : https://github.com/TristanSuper/geek/wiki/Docker-Umami
+* Chatbot IA : https://github.com/TristanSuper/geek/wiki/Docker-Ollama
 
 ***
 
