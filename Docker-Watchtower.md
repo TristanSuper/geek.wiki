@@ -3,6 +3,7 @@
 
 # 🐳 .env
 * WATCHTOWER_SCHEDULE=0 0 3 * * *
+* DOCKER_API_VERSION=1.53
 
 > Le CRON tourne sur l'heure GMT. Dans l'exemple ci-dessus, le CRON s'exécute tous les jours à 5h du matin. 
 
