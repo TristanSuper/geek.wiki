@@ -17,6 +17,7 @@
 # 🐳 Première connexion
 * Utilisateur : root
 * Mot de passe : *le mot de passe est contenu dans le dossier config dans le fichier initial_root_password*
+`sudo docker exec -it gitlab grep 'Password:' /etc/gitlab/initial_root_password`
 
 # 🐳 Ressources
 * https://www.journaldufreenaute.fr/comment-deployer-un-serveur-gitlab-avec-docker/
