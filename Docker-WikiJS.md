@@ -15,7 +15,8 @@
 * DB_TYPE=sqlite
 
 # 🐳 Premier lancement
-* Dans le docker : `cp /wiki/database.sqlite /db/database.sqlite`
+* Dans le docker : `cp /wiki/database.sqlite /db/database.sqlite` ou dans un terminal :
+`sudo docker exec wikijs cp /wiki/database.sqlite /db/database.sqlite`
 * Ajouter en variable d'environnement : `DB_FILEPATH=/db/database.sqlite`
 * Relancer le container
 
