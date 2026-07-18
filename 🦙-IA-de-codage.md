@@ -14,6 +14,7 @@
 * `API configuration`
 > * API provider : Ollama
 > * Model : qwen3-coder
+> * Request timeout : 300000
 * `Features`
 > * Native Tool Call : Oui
 > * Parallel Tool Calling : Non
