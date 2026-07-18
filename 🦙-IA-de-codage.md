@@ -2,7 +2,7 @@
 ## Ollama
 * Installation d'Ollama : https://ollama.com/download
 * Téléchargement du modèle : `ollama pull qwen2.5-coder:7b`
-* Lancement : `ollama rue qwen2.5-coder:7b` puis `/bye`
+* Lancement : `ollama run qwen2.5-coder:7b` puis `/bye`
 ## 🦙 VS Code
 1. Installation VS Code : https://code.visualstudio.com
 1. Installation extension Cline : https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev
