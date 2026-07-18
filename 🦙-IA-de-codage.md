@@ -16,5 +16,12 @@
 * `Features`
 > * Native Tool Call : Oui
 > * Parallel Tool Calling : Non
+* `Auto-approve`
+> * Read project files
+> * Read all files
+> * Edit project files
+> * Edit all files
+> * Execute safe commands
+> * Execute all commands
 
 
