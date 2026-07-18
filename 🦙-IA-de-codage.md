@@ -1,5 +1,5 @@
 # 🦙 IA de codage
-## Ollama
+## 🦙 Ollama
 * Installation d'Ollama : https://ollama.com/download
 * Téléchargement du modèle : `ollama pull qwen2.5-coder:7b`
 * Lancement : `ollama run qwen2.5-coder:7b` puis `/bye`
