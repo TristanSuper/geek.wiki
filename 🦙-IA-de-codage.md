@@ -13,7 +13,7 @@
 > * `API configuration`
 > * API provider : Ollama
 > * Model : qwen2.5-coder:7b
-* Features
+* `Features`
 > * Native Tool Call : Oui
 > * Parallel Tool Calling : Non
 
