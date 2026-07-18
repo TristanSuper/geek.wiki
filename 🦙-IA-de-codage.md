@@ -10,7 +10,7 @@
 * Lancer VS Code
 * Aller dans l'icône `Cline` à gauche de l'écran.
 * `Settings` (La roue dentée en haut de l'écran)
-> * `API configuration`
+* `API configuration`
 > * API provider : Ollama
 > * Model : qwen2.5-coder:7b
 * `Features`
