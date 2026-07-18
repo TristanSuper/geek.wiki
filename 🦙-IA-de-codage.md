@@ -2,8 +2,8 @@
 ## 🦙 Ollama
 * Installation d'Ollama : https://ollama.com/download
 * Ouvrir un terminal :
-> * Téléchargement du modèle : `ollama pull qwen2.5-coder:7b`
-> * Lancement du modèle : `ollama run qwen2.5-coder:7b` puis `/bye`
+> * Téléchargement du modèle : `ollama pull qwen3-coder`
+> * Lancement du modèle : `ollama run qwen3-coder` puis `/bye`
 ## 🦙 VS Code
 1. Installation VS Code : https://code.visualstudio.com
 1. Installation extension Cline : https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev
@@ -13,7 +13,7 @@
 * `Settings` (La roue dentée en haut de l'écran)
 * `API configuration`
 > * API provider : Ollama
-> * Model : qwen2.5-coder:7b
+> * Model : qwen3-coder
 * `Features`
 > * Native Tool Call : Oui
 > * Parallel Tool Calling : Non
